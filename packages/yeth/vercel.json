@@ -1,3 +1,4 @@
 {
-  "installCommand": "bun install --frozen-lockfile"
+  "installCommand": "node scripts/build-env-summary.js && bun install --frozen-lockfile",
+  "buildCommand": "node scripts/build-env-summary.js && bun run build"
 }
